@@ -32,6 +32,6 @@ This repository is a fork. Preserve upstream licensing, binary SDK provenance an
 
 ## Build and verification entry points
 
-No repository CI was found. Inspect the checked-in Xcode project with `xcodebuild -list -project <the checked-in .xcodeproj path>`; choose its declared scheme and a compatible SDK/simulator. Do not invent passing tests or use production signing credentials.
+No repository CI was found. Inspect the checked-in Xcode project with `xcodebuild -list -project TTVIDCardDemo.xcodeproj`; choose its declared scheme and a compatible SDK/simulator. Do not invent passing tests or use production signing credentials.
 
 <!-- guidance-template-version: 1; profile: platform; project-specific content is intentional. Keep instructions concrete when workflows change. -->
